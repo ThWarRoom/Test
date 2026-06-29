@@ -1,0 +1,65 @@
+<!-- ============================================================
+     SHOP — to add an item: copy one <article class="dossier">
+     block and edit the icon, name, price, and description.
+
+     Optional image: add data-fallback-icon + an <img> pointing to
+     assets/images/shop/your-file.png. If the file doesn't exist
+     yet, the icon shows instead automatically — nothing breaks.
+     ============================================================ -->
+
+<section class="page-section">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">QUARTERMASTER</p>
+      <h1 class="h-title lg">Shop</h1>
+      <p class="lede">Units, buildings and upgrades available to every commander.
+      Prices are paid from your city treasury unless noted otherwise.</p>
+    </div>
+
+    <div class="card-grid">
+
+      <article class="dossier">
+        <div class="dossier-icon"><svg class="icon"><use href="#icon-sword"></use></svg></div>
+        <h3>Heavy Infantry</h3>
+        <p>Front-line soldiers built for holding ground. Slow to break, slower to run.</p>
+        <div class="dossier-meta">
+          <span class="badge badge-gold"><svg class="icon" style="width:12px;height:12px"><use href="#icon-coin"></use></svg> 60 Gold</span>
+          <span class="badge badge-mist">Yield: 15 troops</span>
+        </div>
+      </article>
+
+      <article class="dossier">
+        <div class="dossier-icon"><svg class="icon"><use href="#icon-shield"></use></svg></div>
+        <h3>Siege Tower</h3>
+        <p>Breaks through city walls during a siege. Expensive, but decisive.</p>
+        <div class="dossier-meta">
+          <span class="badge badge-gold"><svg class="icon" style="width:12px;height:12px"><use href="#icon-coin"></use></svg> 300 Gold</span>
+          <span class="badge badge-mist">Requires: Workshop Lv.2</span>
+        </div>
+      </article>
+
+      <article class="dossier">
+        <div class="dossier-icon"><svg class="icon"><use href="#icon-gem"></use></svg></div>
+        <h3>Elite Guard</h3>
+        <p>A premium unit purchased with Persian Coin. Outperforms any standard
+        troop type in a direct fight.</p>
+        <div class="dossier-meta">
+          <span class="badge badge-alert"><svg class="icon" style="width:12px;height:12px"><use href="#icon-gem"></use></svg> 1 Persian Coin</span>
+          <span class="badge badge-mist">Yield: 5 troops</span>
+        </div>
+      </article>
+
+      <article class="dossier">
+        <div class="dossier-icon"><svg class="icon"><use href="#icon-coin"></use></svg></div>
+        <h3>Marketplace</h3>
+        <p>Converts surplus resources into gold every turn. The backbone of a
+        healthy treasury.</p>
+        <div class="dossier-meta">
+          <span class="badge badge-gold"><svg class="icon" style="width:12px;height:12px"><use href="#icon-coin"></use></svg> 100 Gold</span>
+          <span class="badge badge-mist">Produces: +35 Gold/turn</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
